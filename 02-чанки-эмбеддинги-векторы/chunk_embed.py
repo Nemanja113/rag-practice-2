@@ -40,7 +40,6 @@ EMBED_BATCH = 32
 
 
 def chunk(text, size, overlap):
-    """Режем текст на чанки фиксированного окна с перекрытием."""
     if len(text) <= size:
         return [text]
     pieces, start = [], 0
@@ -53,7 +52,6 @@ def chunk(text, size, overlap):
 
 
 def embed(texts):
-    """Dense-векторы для списка текстов через Ollama (/api/embed)."""
     vectors = []
     for i in range(0, len(texts), EMBED_BATCH):
         r = requests.post(f"{OLLAMA_URL}/api/embed",
