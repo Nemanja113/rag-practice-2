@@ -35,7 +35,6 @@ FORMATS = (".md", ".pdf", ".docx")
 
 
 def read_text(path):
-    """Возвращает текст документа, способ чтения зависит от формата."""
     if path.endswith(".pdf"):
         with pymupdf.open(path) as pdf:
             return "\n\n".join(page.get_text() for page in pdf)
@@ -47,7 +46,6 @@ def read_text(path):
 
 
 def parse_name(filename):
-    """'03-remote-work.pdf' -> (3, 'remote work', '03-remote-work', '.pdf')."""
     stem, ext = os.path.splitext(filename)
     number, _, rest = stem.partition("-")
     if not number.isdigit():
