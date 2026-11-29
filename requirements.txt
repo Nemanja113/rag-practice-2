@@ -1,0 +1,7 @@
+minio>=7.2,<8
+qdrant-client>=1.12,<2
+snowballstemmer
+pymupdf
+python-docx
+streamlit>=1.40,<2
+requests>=2.31,<3

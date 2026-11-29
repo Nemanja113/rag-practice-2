@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": 1,
+    "title": "отпуск",
+    "format": "pdf",
+    "raw_path": "raw/01-отпуск.pdf",
+    "text_path": "text/01-отпуск.md",
+    "chars": 12374,
+    "uploaded": "2026-11-29 12:49:20"
+  },
+  {
+    "doc_id": 2,
+    "title": "командировки",
+    "format": "docx",
+    "raw_path": "raw/02-командировки.docx",
+    "text_path": "text/02-командировки.md",
+    "chars": 2886,
+    "uploaded": "2026-11-29 12:49:20"
+  },
+  {
+    "doc_id": 3,
+    "title": "удаленная работа",
+    "format": "pdf",
+    "raw_path": "raw/03-удаленная-работа.pdf",
+    "text_path": "text/03-удаленная-работа.md",
+    "chars": 13443,
+    "uploaded": "2026-11-29 12:49:20"
+  },
+  {
+    "doc_id": 4,
+    "title": "персональные данные",
+    "format": "docx",
+    "raw_path": "raw/04-персональные-данные.docx",
+    "text_path": "text/04-персональные-данные.md",
+    "chars": 7142,
+    "uploaded": "2026-11-29 12:49:20"
+  },
+  {
+    "doc_id": 5,
+    "title": "испытательный срок",
+    "format": "pdf",
+    "raw_path": "raw/05-испытательный-срок.pdf",
+    "text_path": "text/05-испытательный-срок.md",
+    "chars": 4241,
+    "uploaded": "2026-11-29 12:49:20"
+  }
+]
