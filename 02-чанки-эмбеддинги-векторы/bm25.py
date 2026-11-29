@@ -32,18 +32,15 @@ STOPWORDS = {
 
 
 def tokens(text):
-    """Слова текста в нормальной форме (без стоп-слов и коротких слов)."""
     words = re.findall(r"[а-яa-z0-9]+", text.lower().replace("ё", "е"))
     return [STEMMER.stemWord(w) for w in words if len(w) > 2 and w not in STOPWORDS]
 
 
 def term_id(term):
-    """Номер слова в sparse-векторе (хэш, чтобы не хранить словарь)."""
     return zlib.crc32(term.encode("utf-8"))
 
 
 def doc_vector(text, avg_len):
-    """Sparse-вектор чанка: вес слова по формуле BM25 (без IDF)."""
     toks = tokens(text)
     length = len(toks) or 1
     indices, values = [], []
@@ -54,6 +51,5 @@ def doc_vector(text, avg_len):
 
 
 def query_vector(text):
-    """Sparse-вектор вопроса: каждое слово с весом 1, остальное сделает IDF в Qdrant."""
     terms = sorted(set(tokens(text)))
     return [term_id(t) for t in terms], [1.0] * len(terms)
