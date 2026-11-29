@@ -1,6 +1,5 @@
 # Практическая №2, вариант 3 — RAG по регламентам компании
 # 4 контейнера: MinIO (хранилище документов) + Qdrant (векторная БД) + Ollama (LLM) + python (скрипты)
-#
 # Поднять:    docker compose up -d
 # Проверить:  docker compose ps
 # Остановить: docker compose down
